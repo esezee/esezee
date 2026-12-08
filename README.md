@@ -15,13 +15,9 @@ int main(void) {
     return 0;
 }
 ```
-### 🛠️ Stack y Herramientas
-<p align="left">
-  <img src="[https://skillicons.dev/icons?i=c,bash,linux,git,github,vscode](https://skillicons.dev/icons?i=c,bash,linux,git,github,vscode)" />
-</p>
+### Stack y Herramientas
+* **Lenguajes:** C, Bash
+* **Entorno y control de versiones:** Linux / Unix, Git, GitHub, VS Code
 
-### 📊 Estadísticas
-<p align="center">
-  <img height="165em" src="[https://github-readme-stats.vercel.app/api?username=esezee&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true](https://github-readme-stats.vercel.app/api?username=esezee&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true)"/>
-  <img height="165em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=esezee&layout=compact&langs_count=6&theme=tokyonight](https://github-readme-stats.vercel.app/api/top-langs/?username=esezee&layout=compact&langs_count=6&theme=tokyonight)"/>
-</p>
+### Actividad
+* Revisa mis proyectos y commits en [mis repositorios](https://github.com/esezee?tab=repositories).
