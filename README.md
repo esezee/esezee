@@ -1,16 +1,18 @@
-## Hi there 👋
+<h1 align="center">Hola, soy Pedro 👋</h1>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Estudiante+de+Ingenier%C3%ADa+Inform%C3%A1tica;C+%26+Unix+Enthusiast;Siempre+picando+c%C3%B3digo" alt="Typing SVG" />
+</p>
 
-<!--
-**esezee/esezee** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```c
+#include <stdio.h>
 
-Here are some ideas to get you started:
+int main(void) {
+    char *usuario = "esezee";
+    char *carrera = "Ingeniería Informática";
+    char *intereses[] = {"Programación en C", "Sistemas Unix", "Desarrollo de Software"};
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+    printf("Bienvenido a mi perfil de GitHub.\n");
+    return 0;
+}git add README.md
+git commit -m "Update profile README"
+git push
